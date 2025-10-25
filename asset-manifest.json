@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/wdd430/static/css/main.1330035d.css",
+    "main.js": "/wdd430/static/js/main.62ee3914.js",
+    "index.html": "/wdd430/index.html",
+    "main.1330035d.css.map": "/wdd430/static/css/main.1330035d.css.map",
+    "main.62ee3914.js.map": "/wdd430/static/js/main.62ee3914.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1330035d.css",
+    "static/js/main.62ee3914.js"
+  ]
+}
