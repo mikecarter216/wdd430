@@ -1,9 +1,12 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Acme Dashboard",
-  description: "A clean financial dashboard built with Next.js and Tailwind CSS",
+  description: "A financial dashboard built with Next.js",
 };
 
 export default function RootLayout({
@@ -13,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-gray-50 text-gray-900">{children}</body>
+      <body className={inter.className}>{children}</body>
     </html>
   );
 }
